@@ -1,7 +1,6 @@
 import { useState, Fragment, useEffect } from 'react';
 import heroImg from './assets/hero.png';
 import reactLogo from './assets/react.svg';
-import viteLogo from './assets/vite.svg';
 import './App.css';
 import { SearchBar } from './SearchBar.jsx';
 import { ResultCard } from './ResultCard.jsx';
